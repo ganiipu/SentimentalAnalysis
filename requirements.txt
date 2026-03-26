@@ -1,0 +1,7 @@
+transformers>=4.36.0
+accelerate
+sentencepiece
+safetensors
+gradio==6.10.0
+torch
+huggingface_hub
